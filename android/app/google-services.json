@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "452072839684",
+    "project_id": "asbs-app-89829",
+    "storage_bucket": "asbs-app-89829.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:452072839684:android:d8f28b73ca2d3e27dab351",
+        "android_client_info": {
+          "package_name": "com.example.asbs_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAcKDVIENKWrNs8F26CFHf55XvXssJkng"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
